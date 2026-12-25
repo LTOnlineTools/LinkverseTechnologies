@@ -1,0 +1,5 @@
+Contact: mailto:care@linkversetechnologies.com
+Expires: 2027-06-25T00:00:00Z
+Preferred-Languages: en, gu, hi
+Canonical: https://linkversetechnologies.com/.well-known/security.txt
+Policy: https://linkversetechnologies.com/security.html
